@@ -100,6 +100,8 @@ By joining the [Backdrop Contributed Project Group](https://github.com/backdrop-
 1. Any project you create or maintain will have the GitHub issue tracker enabled
    for official communication.
 
+1. You agree to follow the [AI Policy](https://backdropcms.org/ai-policy).
+
 1. If any of the above requirements are not met, your access to the Backdrop
    Contrib group -- including all projects and even those that you may have
    originally authored -- may be revoked.
