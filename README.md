@@ -64,8 +64,7 @@ By joining the [Backdrop Contributed Project Group](https://github.com/backdrop-
 (Backdrop Contrib, for short) you agree to the following:
 
 1. You will not push changes to a repository for which you are not a current
-   maintainer (even though joining the Backdrop Contrib group will grant you
-   access to push to any project within).
+   maintainer.
 
 1. You must agree to license your code contributions as GPLv2 or later.
 
